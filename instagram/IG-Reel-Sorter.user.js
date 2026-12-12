@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         IG Premium Outlier Deck (Micro-HUD + Loop Update)
+// @name         IG Reel Sorter (get ouliers)
 // @namespace    http://tampermonkey.net/
 // @version      15.0
 // @description  Hunts down unmounted React nodes, features a micro-HUD, and bridges the video player directly back to the outlier list.
